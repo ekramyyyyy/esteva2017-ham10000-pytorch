@@ -1,0 +1,32 @@
+# Data: HAM10000 images and metadata are not part of this repo
+data/
+HAM10000/
+*.zip
+*.tab
+checkpoints/
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
